@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: student-grading-system
+    # Use Docker environment so Render will build the provided Dockerfile which
+    # installs system build dependencies needed by pandas/matplotlib/reportlab
+    env: docker
+    branch: main
+    region: oregon
+    plan: free
+    dockerfilePath: Dockerfile
+    envVars: []
